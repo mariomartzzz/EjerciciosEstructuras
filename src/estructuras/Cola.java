@@ -56,4 +56,6 @@ public class Cola {
 		for(int i=0;i<origen.length;i++)
 			destino[i]=origen[i];
 	}
+	
+	//probando
 }
